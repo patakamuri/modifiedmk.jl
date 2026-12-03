@@ -1,0 +1,10 @@
+name = "modifiedmk"
+uuid = "ee66c30d-5b23-469f-96db-c984fbceffca"
+version = "0.1.0"
+authors = ["sandeep-kumar.patakamuri <sandeep-kumar.patakamuri@siemens.com>"]
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
